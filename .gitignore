@@ -1,0 +1,8 @@
+.vscode/*
+server/src/commands/*.o
+server/src/*.o
+myteams_server
+client/src/*.o
+myteams_cli
+tests/
+tester_myteams.sh
